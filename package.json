@@ -3,6 +3,13 @@
   "version": "0.20.12",
   "description": "Common UI for my projects.",
   "type": "module",
+  "svelte": "./src/lib/index.ts",
+  "types": "./src/lib/index.ts",
+  "exports": {
+    ".": "./src/lib/index.ts",
+    "./util": "./src/lib/util.ts",
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "dev": "vite dev --host 0.0.0.0",
     "build": "vite build",
