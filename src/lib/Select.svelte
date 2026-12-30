@@ -101,7 +101,7 @@
 	import { genId, focus as focusUtil } from './util';
 	import Icon from './Icon.svelte';
 
-	export let value: string | number | undefined = undefined;
+	export let value: string | number | undefined | null = undefined;
 	export let placeholder = '';
 	export let id = genId();
 	export let name = '';

@@ -5,6 +5,11 @@
   "type": "module",
   "svelte": "./src/lib/index.ts",
   "types": "./src/lib/index.ts",
+  "typesVersions": {
+    "*": {
+      "util": ["./src/lib/util.ts"]
+    }
+  },
   "exports": {
     ".": "./src/lib/index.ts",
     "./util": "./src/lib/util.ts",
